@@ -9,7 +9,7 @@ console.log(bmi.value)
 }
 </script>
 <template>
-  <h1>โปรแกรมคำนวน</h1>
+  <h1>โปรแกรมคำนวน awd</h1>
   กรุณาป้อนํนํ้าหนัก
   <input type="text" v-model="weight">
   <br>
